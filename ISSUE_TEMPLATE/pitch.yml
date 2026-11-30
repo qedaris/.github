@@ -1,0 +1,39 @@
+name: Pitch
+description: A shaped piece of work for the betting table.
+type: Pitch
+projects: ["qedaris/3"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: The situation that makes this worth doing, with a concrete example.
+    validations:
+      required: true
+  - type: dropdown
+    id: appetite
+    attributes:
+      label: Appetite
+      description: How much time this problem is worth, not an estimate of the solution.
+      options:
+        - Small batch, up to two weeks
+        - Big batch, one six-week cycle
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solution
+      description: The main elements, rough enough to leave the details to the team. Sketches and breadboards help.
+    validations:
+      required: true
+  - type: textarea
+    id: rabbit-holes
+    attributes:
+      label: Rabbit holes
+      description: Risks you found while shaping and how the solution avoids them.
+  - type: textarea
+    id: no-gos
+    attributes:
+      label: No-gos
+      description: What this pitch leaves out on purpose.

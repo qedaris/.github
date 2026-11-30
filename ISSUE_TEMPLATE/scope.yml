@@ -1,0 +1,20 @@
+name: Scope
+description: A part of a bet the team can finish and show on its own.
+type: Scope
+projects: ["qedaris/3"]
+body:
+  - type: markdown
+    attributes:
+      value: Create scopes during the cycle, then add each one as a sub-issue of its bet.
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: What someone can see or do once this scope is finished.
+    validations:
+      required: true
+  - type: textarea
+    id: unknowns
+    attributes:
+      label: Open unknowns
+      description: What you still have to figure out. Move the scope downhill once nothing is left here.
