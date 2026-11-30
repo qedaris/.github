@@ -1,7 +1,6 @@
 name: Bug
 description: Something behaves differently from what it should.
 type: Bug
-projects: ["qedaris/3"]
 body:
   - type: textarea
     id: observed

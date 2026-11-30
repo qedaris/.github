@@ -1,7 +1,6 @@
 name: Pitch
 description: A shaped piece of work for the betting table.
 type: Pitch
-projects: ["qedaris/3"]
 body:
   - type: textarea
     id: problem

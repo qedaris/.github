@@ -1,7 +1,6 @@
 name: Scope
 description: A part of a bet the team can finish and show on its own.
 type: Scope
-projects: ["qedaris/3"]
 body:
   - type: markdown
     attributes:
